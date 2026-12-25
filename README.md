@@ -24,7 +24,7 @@ A focused REST API built with **Node.js, TypeScript, Express, and native MongoDB
    ```
    - `MONGODB_URI`: Your MongoDB connection string
    - `MONGODB_DB_NAME`: Database name (default: `edulens`)
-   - `OPENROUTER_API_KEY`: Optional — if omitted or unavailable, the rule-based fallback is used automatically
+   - `OPENROUTER_API_KEY`:
 
 3. **Start the development server**
    ```bash
